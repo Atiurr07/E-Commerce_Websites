@@ -1,0 +1,31 @@
+{% extends 'forms.html' %}
+
+{% block title %} Reset Request Page {% endblock %}
+
+{% block body %}
+
+<!-- Login section start -->
+
+<section class="base" id="base-signup">
+    <div class="base-content">
+        <div class="form">
+            <h3>
+                Reset your<br> Account
+            </h3>
+            
+            <hr class="first">
+            <form method="POST">
+                {{ form.hidden_tag() }}
+
+                <div class="email"><h4>Email Address</h4>{{ form.email }} <hr></div>
+                
+                <div class="buttons">
+                    {{ form.submit() }}
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+
+{% endblock %}
